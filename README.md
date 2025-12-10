@@ -14,12 +14,12 @@ Currently supports **STL** (Stereolithography) and **SLC** (Slice Contour) file 
 - Fully tested with pytest
 
 ## How to run
-###Install dependencies using **Poetry**:
+### Install dependencies using **Poetry**:
 ``` 
 poetry install 
 ```
 
-###To run the program using **Poetry**:
+### To run the program using **Poetry**:
 ``` 
 poetry run combined 
 ```
@@ -28,7 +28,7 @@ The script will prompt you to enter a file path.
 You need to provide a valid STL or SLC file.
 The program will continue to run until you input a valid file.
 
-###To run tests:
+### To run tests:
 ```
 poetry run pytest 
 ```
